@@ -26,7 +26,7 @@
         </div>
         <slot name="header"> </slot>
       </nav>
-      <slot name="body"> </slot>
+      <div class="w-full px-4"><slot name="body"> </slot></div>
     </div>
     <div class="drawer-side z-10">
       <label

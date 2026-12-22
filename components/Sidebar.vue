@@ -1,4 +1,11 @@
 <script setup>
+// Pages kept online but left out of the menu. Delete an entry to show it again.
+const hidden = ["/humour", "/news", "/newstoday", "/philevents"];
+const visible = (list) =>
+  list.filter(
+    (e) => !hidden.some((h) => e._path === h || e._path.startsWith(h + "/")),
+  );
+
 function order_content_list(list) {
   // TODO: reactive?
   const res = {};
@@ -33,6 +40,6 @@ function order_content_list(list) {
 
 <template>
   <ContentList path="/" v-slot="{ list }">
-    <Entry :list="order_content_list(list)" />
+    <Entry :list="order_content_list(visible(list))" />
   </ContentList>
 </template>

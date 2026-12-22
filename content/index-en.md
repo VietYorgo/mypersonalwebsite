@@ -1,8 +1,9 @@
 ---
-title: Georgios Michalopoulos - Greek Tuition & Bookstore
+title: Greek with Yorgo - Online Greek Lessons & Bookstore
+description: "Online Greek lessons with Georgios (Yorgo) Michalopoulos, PhD Oxford. 15 euros per hour, explained in English, Italian, Spanish, French or Russian."
 ---
 
-[🇬🇷 Ελληνικά](./index-el.md)
+[🇬🇷 Ελληνικά](/)
 
 # Georgios (Yorgo) Michalopoulos
 
@@ -19,23 +20,30 @@ title: Georgios Michalopoulos - Greek Tuition & Bookstore
 ## What brings you here today?
 
 ### 🏛️ Greek Language Tuition
-Looking for professional 1-on-1 Modern Greek instruction?
+Looking for professional 1-on-1 Modern Greek instruction? Lessons are online and cost **15 euros per hour**, explained in your language:
+
+* 🇬🇧 **English:** Online Greek lessons, explained in English.
+* 🇮🇹 **Italiano:** Lezioni di greco online, spiegate in italiano.
+* 🇪🇸 **Español:** Clases de griego en línea, explicadas en español.
+* 🇫🇷 **Français :** Cours de grec en ligne, expliqués en français.
+* 🇷🇺 **Русский:** Онлайн-уроки греческого языка с объяснениями на русском.
+
 * Customized lessons for all levels (beginners to advanced)
 * Over 10 years of language teaching experience
 * Backed by Oxford & Cambridge academic training
 
 👉 **[Book a Class via Google Calendar](./ClassBooking.md)**
-👉 **[Explore Greek Language Resources](./LResources/3. GreekR.md)**
+👉 **[Explore Greek Language Resources](/lresources/greekr)**
 
 ---
 
 ### 📚 Κόμιξ και Κουλτούρα (Books & CDs)
 Looking for secondhand books, European comics, or music CDs?
 * Marketplace store links (Metabook / Vendora)
-* Order fulfillment dates, shipping schedules, and payment details
+* Shipping information and availability
 * Direct customer support contact
 
-👉 **[View Store Info & Marketplace Listings](./InfoGreek.md)**
+👉 **[View Store Info & Marketplace Listings](https://vietyorgo.github.io/Comics-and-Culture/)**
 
 ---
 

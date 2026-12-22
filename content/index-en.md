@@ -49,7 +49,7 @@ I am a professional language instructor and modern historian splitting my time b
 
 ### Academic Background
 * Lecturer, Panteion University, Athens (one year)
-* PhD, University of Oxford (2014)
+* PhD, University of Oxford (completed 2014)
 * MPhil, Cambridge University (2008) ([View diploma](https://i.imgur.com/WBvVSs6.jpeg))
 
 <div class="image-banner">

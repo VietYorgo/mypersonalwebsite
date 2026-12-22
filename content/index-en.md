@@ -7,10 +7,6 @@ description: "Online Greek lessons with Georgios (Yorgo) Michalopoulos, PhD Oxfo
 
 # Georgios (Yorgo) Michalopoulos
 
-<div class="image-banner">
-<img src="https://i.imgur.com/XS0Q1mb.jpeg" alt="Oxford Graduation" />
-</div>
-
 **Language Educator (PhD Oxford, MPhil Cambridge) & Book/Music seller**
 
 *I teach Greek and hunt down old books and CDs.*
@@ -55,6 +51,10 @@ I am a professional language instructor and modern historian splitting my time b
 * Lecturer, Panteion University, Athens (one year)
 * PhD, University of Oxford (2014)
 * MPhil, Cambridge University (2008) ([View diploma](https://i.imgur.com/WBvVSs6.jpeg))
+
+<div class="image-banner">
+<img src="https://i.imgur.com/XS0Q1mb.jpeg" alt="Oxford Graduation" />
+</div>
 
 * **Professional Profile**: [LinkedIn](https://www.linkedin.com/in/georgios-michalopoulos-82bb4396/)
 
